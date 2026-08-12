@@ -1,0 +1,48 @@
+{
+  "name": "xdownloader",
+  "version": "0.1.0",
+  "description": "Download the highest-quality video from a public X/Twitter post.",
+  "type": "module",
+  "bin": {
+    "xdownloader": "bin/xdownloader.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test",
+    "prepublishOnly": "npm run lint && npm test",
+    "start": "node bin/xdownloader.js"
+  },
+  "keywords": [
+    "x",
+    "twitter",
+    "video",
+    "downloader",
+    "cli"
+  ],
+  "author": "cntopcode",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cntopcode/xdownloader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cntopcode/xdownloader/issues"
+  },
+  "homepage": "https://github.com/cntopcode/xdownloader#readme",
+  "devDependencies": {
+    "@eslint/js": "^9.32.0",
+    "eslint": "^9.32.0",
+    "globals": "^16.3.0"
+  }
+}
