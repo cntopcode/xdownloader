@@ -5,19 +5,19 @@
 ## 快速开始
 
 ```bash
-npx xdownloader "https://x.com/example/status/123456789"
+npx @cntopcode/xdownloader "https://x.com/example/status/123456789"
 ```
 
 视频默认保存到 `~/Downloads`。如需指定目录：
 
 ```bash
-npx xdownloader "帖子链接" --output-dir ./videos
+npx @cntopcode/xdownloader "帖子链接" --output-dir ./videos
 ```
 
 ## 全局安装
 
 ```bash
-npm install --global xdownloader
+npm install --global @cntopcode/xdownloader
 xdownloader "帖子链接"
 ```
 

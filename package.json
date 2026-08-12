@@ -1,5 +1,5 @@
 {
-  "name": "xdownloader",
+  "name": "@cntopcode/xdownloader",
   "version": "0.1.0",
   "description": "Download the highest-quality video from a public X/Twitter post.",
   "type": "module",

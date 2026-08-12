@@ -7,19 +7,19 @@ Download the highest-quality MP4 video from a public X/Twitter post.
 ## Quick start
 
 ```bash
-npx xdownloader "https://x.com/example/status/123456789"
+npx @cntopcode/xdownloader "https://x.com/example/status/123456789"
 ```
 
 The video is saved to `~/Downloads` by default. Use a custom directory with:
 
 ```bash
-npx xdownloader "POST_URL" --output-dir ./videos
+npx @cntopcode/xdownloader "POST_URL" --output-dir ./videos
 ```
 
 ## Install globally
 
 ```bash
-npm install --global xdownloader
+npm install --global @cntopcode/xdownloader
 xdownloader "POST_URL"
 ```
 
